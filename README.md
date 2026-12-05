@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Nekomo-Extensions](https://github.com/Nekomo-App/Nekomo-Extensions)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Nekomo Extensions
 
 A community-maintained compatibility and documentation hub for extensions and external sources used with Nekomo.
